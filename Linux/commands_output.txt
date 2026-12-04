@@ -1,0 +1,55 @@
+=== ls -la ~ ===
+total 52
+drwxr-x--- 7 shubham shubham 4096 Dec  1 14:27 .
+drwxr-xr-x 3 root    root    4096 Nov  7 15:03 ..
+-rw------- 1 shubham shubham 1292 Dec  1 14:58 .bash_history
+-rw-r--r-- 1 shubham shubham  220 Nov  7 15:03 .bash_logout
+-rw-r--r-- 1 shubham shubham 3771 Nov  7 15:03 .bashrc
+drwxr-x--- 4 shubham shubham 4096 Nov  7 15:06 .cache
+drwxr-x--- 3 shubham shubham 4096 Nov  7 15:06 .config
+-rw-r--r-- 1 shubham shubham   83 Nov 13 07:32 .gitconfig
+drwxr-xr-x 2 shubham shubham 4096 Nov  7 15:06 .landscape
+-rw------- 1 shubham shubham   20 Nov 13 07:33 .lesshst
+drwx------ 3 shubham shubham 4096 Dec  1 14:27 .local
+-rw-r--r-- 1 shubham shubham    0 Dec  4 05:16 .motd_shown
+-rw-r--r-- 1 shubham shubham  807 Nov  7 15:03 .profile
+drwxr-xr-x 4 shubham shubham 4096 Nov 13 07:35 cse103_lab
+
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.1  24180 15416 ?        Ss   05:16   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  05:16   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   05:16   0:00 init-watcher
+root           7  0.0  0.0   3820  2296 hvc0     Sl+  05:16   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          47  0.0  0.2  50672 21088 ?        S<s  05:16   0:00 /usr/lib/systemd/systemd-journald
+systemd+      80  0.0  0.1  22416 14448 ?        Ss   05:16   0:00 /usr/lib/systemd/systemd-resolved
+root          89  0.0  0.1  34900 12200 ?        Ss   05:16   0:00 /usr/lib/systemd/systemd-udevd
+root         136  0.0  0.0   2888  1948 ?        Ss   05:16   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         155  0.0  0.0   4472  3088 ?        Ss   05:16   0:00 /usr/sbin/cron -f -P
+
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         476G   78G  399G  17% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.8G   36K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  564K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G   80K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   80K  3.8G   1% /mnt/wslg/doc
+C:\             476G   78G  399G  17% /mnt/c
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           772M   12K  772M   1% /run/user/1000
+
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       573Mi       6.9Gi       4.1Mi       277Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
