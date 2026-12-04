@@ -1,0 +1,19 @@
+==========================================
+Name: YOUR_NAME | Roll No: YOUR_ROLL_NUMBER
+Date: Fri Dec  4 05:24:03 UTC 2026
+==========================================
+CPU Model & Cores:
+CPU(s):                                  18
+Model name:                              Intel(R) Core(TM) Ultra 5 125H
+NUMA node0 CPU(s):                       0-17
+------------------------------------------
+Memory Usage (Total & Used):
+Total: 7.5Gi, Used: 562Mi
+------------------------------------------
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+      1 systemd          0.1
+    171 networkd-dispat  0.0
+     89 systemd-udevd    0.0
+==========================================
+Report generated successfully.
